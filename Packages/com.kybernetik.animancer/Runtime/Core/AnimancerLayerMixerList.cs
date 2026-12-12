@@ -58,7 +58,8 @@ namespace Animancer
                 if (layer._Mask is null)
                     return;
 
-                _DefaultMask ??= new();
+                if (_DefaultMask == null)
+                    _DefaultMask = new();
 
                 mask = _DefaultMask;
             }

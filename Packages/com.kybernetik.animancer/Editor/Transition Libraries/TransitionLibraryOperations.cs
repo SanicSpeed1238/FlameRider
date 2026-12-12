@@ -111,6 +111,7 @@ namespace Animancer.Editor.TransitionLibraries
             var group = new TransitionGroup
             {
                 Name = $"Transition Group {groups.Count}",
+                Index = window.Data.Transitions.Length,
             };
 
             groups.Add(group);
@@ -265,6 +266,7 @@ namespace Animancer.Editor.TransitionLibraries
                 case 0:// Remove.
                     window.Selection.Deselect();
                     window.RecordUndo().RemoveTransition(index);
+                    TransitionLibraryOrdering.AdjustGroupsOnTransitionRemoved(window, index);
                     break;
 
                 case 2:// Delete.
@@ -279,6 +281,7 @@ namespace Animancer.Editor.TransitionLibraries
                     }
 
                     window.Data.RemoveTransition(index);
+                    TransitionLibraryOrdering.AdjustGroupsOnTransitionRemoved(window, index);
                     Undo.ClearUndo(window);
 
                     break;

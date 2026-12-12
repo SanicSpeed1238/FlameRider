@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 910a1d11be841044ca2060b42688b520
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/MeshEffects/Runtime/Data/LoopedEffectDatabase.asset
+  uploadId: 1045398

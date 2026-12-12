@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: b224e8da89b4c1c4a9a1d2a658d14a15
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/BevelLightController.cs
+  uploadId: 1045398

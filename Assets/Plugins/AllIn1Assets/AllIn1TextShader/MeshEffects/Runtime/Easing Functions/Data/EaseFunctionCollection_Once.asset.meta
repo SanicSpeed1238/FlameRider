@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 885a0fe3ad7cdd54a96fa84d38853b92
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/MeshEffects/Runtime/Easing
+    Functions/Data/EaseFunctionCollection_Once.asset
+  uploadId: 1045398

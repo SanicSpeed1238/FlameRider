@@ -8,7 +8,7 @@ using System.Reflection;
 [assembly: AssemblyProduct("Animancer")]
 [assembly: AssemblyCompany("Kybernetik")]
 [assembly: AssemblyCopyright("Copyright © Kybernetik 2018-2026")]
-[assembly: AssemblyVersion("8.3.1.37")]
+[assembly: AssemblyVersion("8.4.1.40")]
 
 #if UNITY_EDITOR
 

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: fc7cbfe3c5e339d4a9e8c5d50a1b9b03
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/Utilities/EasingFunctions.cs
+  uploadId: 1045398

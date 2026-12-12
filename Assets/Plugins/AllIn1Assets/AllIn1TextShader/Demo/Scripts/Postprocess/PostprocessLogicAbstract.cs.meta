@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 998310367d26b7149a29a46615496cfe
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/Demo/Scripts/Postprocess/PostprocessLogicAbstract.cs
+  uploadId: 1045398

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 31e25a28939be904d8e9c0707bef8e17
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/Demo/Postprocess Config/PostprocessConfig_VisualNovel.asset
+  uploadId: 1045398

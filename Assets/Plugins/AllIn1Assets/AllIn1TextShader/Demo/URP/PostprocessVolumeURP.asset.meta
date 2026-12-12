@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 40188422189e6744786d0cd2dd58f28e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/Demo/URP/PostprocessVolumeURP.asset
+  uploadId: 1045398

@@ -164,6 +164,7 @@ namespace Animancer
         /************************************************************************************************************************/
 
         /// <summary>Adds the `item` to the list of spares so it can be reused.</summary>
+        /// <remarks>Overrides must call <c>base.Release(item);</c>.</remarks>
         public virtual void Release(T item)
         {
 #if UNITY_ASSERTIONS
@@ -295,7 +296,7 @@ namespace Animancer
     /************************************************************************************************************************/
 
     /// https://kybernetik.com.au/animancer/api/Animancer/AnimancerUtilities
-    public static partial class AnimancerUtilities
+    partial class AnimancerUtilities // ObjectPool.cs
     {
         /************************************************************************************************************************/
 

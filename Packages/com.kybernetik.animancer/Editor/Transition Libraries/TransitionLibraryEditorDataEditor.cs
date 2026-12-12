@@ -2,6 +2,7 @@
 
 #if UNITY_EDITOR
 
+using System;
 using UnityEditor;
 using UnityEngine;
 
@@ -14,8 +15,8 @@ namespace Animancer.Editor.TransitionLibraries
     {
         /************************************************************************************************************************/
 
-        private SerializedProperty _Library;
-        private SerializedProperty _Sort;
+        [NonSerialized] private SerializedProperty _Library;
+        [NonSerialized] private SerializedProperty _Sort;
 
         /************************************************************************************************************************/
 

@@ -44,8 +44,7 @@ namespace Animancer
         /// The <see cref="UnityEngine.Animator"/> component which this script controls.
         /// </summary>
         /// <remarks>
-        /// If you need to set this value at runtime you are likely better off using a proper
-        /// <see cref="AnimancerComponent"/>.
+        /// Changing this property will destroy and recreate the entire <see cref="PlayableGraph"/>.
         /// </remarks>
         public Animator Animator
         {
@@ -65,8 +64,11 @@ namespace Animancer
 
         /// <summary>[<see cref="SerializeField"/>] The <see cref="AnimationClip"/> that will be played.</summary>
         /// <remarks>
-        /// If you need to set this value at runtime you are likely better off using a proper
-        /// <see cref="AnimancerComponent"/>.
+        /// If you need to set this value at runtime then it may be more efficient to use a proper
+        /// <see cref="AnimancerComponent"/> because <see cref="SoloAnimation"/> is only optimized
+        /// to play one animation. Changing this property will destroy and recreate the entire
+        /// <see cref="PlayableGraph"/> instead of just creating a new <see cref="AnimationClipPlayable"/>
+        /// and reusing it whenever the same clip is played.
         /// </remarks>
         public AnimationClip Clip
         {
@@ -130,11 +132,7 @@ namespace Animancer
 
                 if (value)
                 {
-                    if (!IsInitialized)
-                    {
-                        Play();
-                    }
-                    else
+                    if (IsInitialized)
                     {
                         _Graph.Play();
 
@@ -143,6 +141,10 @@ namespace Animancer
                         if (!UnityEditor.EditorApplication.isPlayingOrWillChangePlaymode)
                             _Graph.Evaluate(0.00001f);
 #endif
+                    }
+                    else
+                    {
+                        Play();
                     }
                 }
                 else
@@ -378,15 +380,14 @@ namespace Animancer
         /// <summary>Plays the <see cref="Clip"/> on the target <see cref="Animator"/>.</summary>
         protected virtual void OnEnable()
         {
-            if (!_IsPlaying)
-                Play();
+            IsPlaying = true;
         }
 
         /************************************************************************************************************************/
 
         /// <summary>
-        /// Checks if the animation is done
-        /// so it can pause the <see cref="PlayableGraph"/> to improve performance.
+        /// Checks if the animation is done so it can pause the
+        /// <see cref="PlayableGraph"/> to improve performance.
         /// </summary>
         protected virtual void LateUpdate()
         {

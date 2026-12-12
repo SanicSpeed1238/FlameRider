@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 15df3cddcc6c5364681c8a7dc75c53b8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/Demo/Showcases/Configs/LoopedConfig_TravelRainbow.asset
+  uploadId: 1045398

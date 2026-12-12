@@ -7,12 +7,11 @@ using System.Collections;
 using System.Collections.Generic;
 using System.Runtime.CompilerServices;
 using UnityEngine;
-using Object = UnityEngine.Object;
 
 namespace Animancer
 {
     /// https://kybernetik.com.au/animancer/api/Animancer/AnimancerEvent
-    partial struct AnimancerEvent
+    partial struct AnimancerEvent // AnimancerEvent.Sequence.cs
     {
         /// <summary>
         /// A variable-size list of <see cref="AnimancerEvent"/>s which keeps itself sorted
@@ -27,7 +26,7 @@ namespace Animancer
         /// </remarks>
         /// https://kybernetik.com.au/animancer/api/Animancer/Sequence
         /// 
-        public partial class Sequence :
+        public partial class Sequence : // AnimancerEvent.Sequence.cs
             IEnumerable<AnimancerEvent>,
             ICloneable<Sequence>
         {

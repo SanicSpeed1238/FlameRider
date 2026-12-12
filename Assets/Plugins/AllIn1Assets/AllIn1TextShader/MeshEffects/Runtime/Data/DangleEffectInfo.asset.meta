@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9a430898d8909c6469e7805eba032a59
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/MeshEffects/Runtime/Data/DangleEffectInfo.asset
+  uploadId: 1045398

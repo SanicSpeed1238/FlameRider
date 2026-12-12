@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 8e53b14bac39ede4eb8309e35931b87a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/Editor/AllIn1TextPropertiesConfig.cs
+  uploadId: 1045398

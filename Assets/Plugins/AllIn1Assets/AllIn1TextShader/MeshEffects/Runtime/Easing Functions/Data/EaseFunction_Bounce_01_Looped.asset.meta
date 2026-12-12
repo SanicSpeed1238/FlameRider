@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 19f791e8f61511840af8d9103fe355b8
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/MeshEffects/Runtime/Easing
+    Functions/Data/EaseFunction_Bounce_01_Looped.asset
+  uploadId: 1045398

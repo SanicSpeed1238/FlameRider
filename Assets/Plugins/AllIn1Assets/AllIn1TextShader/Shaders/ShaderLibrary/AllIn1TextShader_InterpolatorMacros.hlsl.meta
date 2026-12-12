@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: ec488062a843ada40870d9fefa43f119
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/Shaders/ShaderLibrary/AllIn1TextShader_InterpolatorMacros.hlsl
+  uploadId: 1045398

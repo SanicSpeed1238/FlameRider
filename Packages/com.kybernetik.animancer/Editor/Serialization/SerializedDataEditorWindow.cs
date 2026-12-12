@@ -420,11 +420,17 @@ namespace Animancer.Editor
 
             // Revert.
             if (GUI.Button(leftArea, RevertLabel, styles.left))
+            {
+                AnimancerGUI.Deselect();
                 Revert();
+            }
 
             // Apply.
             if (GUI.Button(middleArea, ApplyLabel, styles.middle))
+            {
+                AnimancerGUI.Deselect();
                 Apply();
+            }
 
             // Auto Apply.
             var autoApply = AutoApply;

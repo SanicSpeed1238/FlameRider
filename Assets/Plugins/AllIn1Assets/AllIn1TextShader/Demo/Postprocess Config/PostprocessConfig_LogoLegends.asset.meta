@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: dc87e58cffe679544a8aef20265e2c3a
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/Demo/Postprocess Config/PostprocessConfig_LogoLegends.asset
+  uploadId: 1045398

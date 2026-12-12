@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 91cce5a63bf65b249b67e14e5acf695c
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/Scripts/Text Layers/TextLayerMaster.cs
+  uploadId: 1045398

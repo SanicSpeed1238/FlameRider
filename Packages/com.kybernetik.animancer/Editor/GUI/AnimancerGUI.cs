@@ -13,7 +13,7 @@ namespace Animancer.Editor
 {
     /// <summary>[Editor-Only] Various GUI utilities used throughout Animancer.</summary>
     /// https://kybernetik.com.au/animancer/api/Animancer.Editor/AnimancerGUI
-    public static partial class AnimancerGUI
+    public static partial class AnimancerGUI // AnimancerGUI.cs
     {
         /************************************************************************************************************************/
         #region Standard Values

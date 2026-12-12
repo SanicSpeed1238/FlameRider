@@ -59,8 +59,10 @@ namespace Animancer.Editor
         /// <item>[36] = v8.3.0: 2026-03-28.</item>
         /// <item>[37] = v8.3.1: 2026-04-06.</item>
         /// <item>[38] = v8.3.2: 2026-05-17.</item>
+        /// <item>[39] = v8.4.0: 2026-06-21.</item>
+        /// <item>[40] = v8.4.1: 2026-11-04.</item>
         /// </list></example>
-        public override int ReleaseNumber => 38;
+        public override int ReleaseNumber => 40;
 
         /// <inheritdoc/>
         public override string VersionName => Strings.DocsURLs.VersionName;

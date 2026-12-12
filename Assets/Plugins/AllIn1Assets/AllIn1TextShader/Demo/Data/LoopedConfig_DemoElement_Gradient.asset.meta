@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 10aa4dd7547719646b0130e50edc3bfa
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/Demo/Data/LoopedConfig_DemoElement_Gradient.asset
+  uploadId: 1045398

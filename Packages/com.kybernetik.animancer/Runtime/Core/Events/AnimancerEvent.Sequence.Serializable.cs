@@ -8,10 +8,10 @@ using UnityEngine;
 namespace Animancer
 {
     /// https://kybernetik.com.au/animancer/api/Animancer/AnimancerEvent
-    partial struct AnimancerEvent
+    partial struct AnimancerEvent // AnimancerEvent.Sequence.Serializable.cs
     {
         /// https://kybernetik.com.au/animancer/api/Animancer/Sequence
-        partial class Sequence
+        partial class Sequence // AnimancerEvent.Sequence.Serializable.cs
         {
             /// <summary>
             /// Serializable data which can be used to construct an <see cref="Sequence"/> using
@@ -367,8 +367,17 @@ namespace Animancer
                 #endregion
                 /************************************************************************************************************************/
                 #region Serialization
-                /************************************************************************************************************************/
 #if UNITY_EDITOR
+                /************************************************************************************************************************/
+
+                /// <summary>[Editor-Only] Resets static fields in case the Play Mode Domain Reload is disabled.</summary>
+                [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.SubsystemRegistration)]
+                private static void Initialize()
+                {
+                    OnBeforeSerialize = default;
+                    DisableCompactArrays = default;
+                }
+
                 /************************************************************************************************************************/
 
                 /// <summary>[Editor-Only] Does nothing.</summary>
@@ -441,7 +450,6 @@ namespace Animancer
 
                 /************************************************************************************************************************/
 #endif
-                /************************************************************************************************************************/
                 #endregion
                 /************************************************************************************************************************/
             }

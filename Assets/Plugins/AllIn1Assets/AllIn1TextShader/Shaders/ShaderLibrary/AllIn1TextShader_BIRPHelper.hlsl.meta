@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 54263012170dfb3459d6f33bc574f33d
+ShaderIncludeImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 423436
+  packageName: All In 1 Text Toolkit
+  packageVersion: 1.11
+  assetPath: Assets/Plugins/AllIn1Assets/AllIn1TextShader/Shaders/ShaderLibrary/AllIn1TextShader_BIRPHelper.hlsl
+  uploadId: 1045398
